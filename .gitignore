@@ -1,0 +1,7 @@
+bank_gui
+*.o
+*.out
+build/
+accounts.dat
+bank_gui.cpp.bak
+.DS_Store

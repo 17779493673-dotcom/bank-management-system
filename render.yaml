@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: bank-management-system
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
